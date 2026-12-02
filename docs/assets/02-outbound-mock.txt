@@ -1,0 +1,19 @@
+офлайн-прогон · Недозвон и решение о повторе
+> uv run --no-sync b24-voice-bridge outbound-mock
+{
+  "outcomes": {
+    "confirmed": 1,
+    "declined": 1,
+    "gateway_error": 1,
+    "no_answer": 1,
+    "rescheduled": 1,
+    "timeout": 1
+  },
+  "queued": 5,
+  "receipts": {
+    "accepted": 11,
+    "conflict": 5,
+    "duplicate": 17,
+    "ineligible": 1
+  }
+}

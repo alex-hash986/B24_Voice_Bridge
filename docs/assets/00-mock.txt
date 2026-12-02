@@ -1,0 +1,6 @@
+офлайн-прогон · Базовая проверка
+> uv run --no-sync b24-voice-bridge mock
+{
+  "accepted": 13,
+  "duplicate": 1
+}

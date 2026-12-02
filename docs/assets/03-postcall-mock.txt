@@ -1,0 +1,10 @@
+офлайн-прогон · Повтор после открытия SQLite
+> uv run --no-sync b24-voice-bridge postcall-mock
+{
+  "applied": 2,
+  "duplicate": 2,
+  "mutations": 2,
+  "processing.failed": 1,
+  "summary.ready": 1,
+  "transcript.ready": 1
+}

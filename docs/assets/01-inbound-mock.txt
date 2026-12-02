@@ -1,0 +1,19 @@
+офлайн-прогон · Обратный звонок и fallback
+> uv run --no-sync b24-voice-bridge inbound-mock
+{
+  "reasons": {
+    "processing_error": 2,
+    "request_callback": 1,
+    "requested": 1,
+    "timeout": 1,
+    "unknown_intent": 2
+  },
+  "receipts": {
+    "accepted": 28,
+    "duplicate": 14
+  },
+  "routes": {
+    "callback_queue": 1,
+    "operator": 6
+  }
+}

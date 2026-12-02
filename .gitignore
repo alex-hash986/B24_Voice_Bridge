@@ -1,0 +1,30 @@
+/.env
+/.venv*/
+__pycache__/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+/build/
+/dist/
+
+# Local configuration and test artifacts
+.env.*
+!.env.example
+.env
+.pytest_cache/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Local reference material and live CRM artifacts
+/Референсы/
+/скриншоты/
+/Новый текстовый документ.txt
+/docs/live-deal-31.py
+/docs/assets/live-deal-31-crm-fields.png
+
+/status.md
+/docs/assets/*-mock.png
